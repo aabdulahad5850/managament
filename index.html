@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA.EVENTS | Premier Event Management Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box1" id="preloader">
+        <div class="box2">
+            <div class="box3"></div>
+            <span class="box4">VELORA.EVENTS</span>
+        </div>
+    </div>
+
+    <div class="box5" id="overlay"></div>
+
+    <aside class="box6" id="wishlistDrawer">
+        <div class="box7">
+            <h3 class="box8">Saved Events</h3>
+            <button class="box9" id="closeWishlist"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="box10" id="wishlistItems"></div>
+    </aside>
+
+    <aside class="box11" id="cartDrawer">
+        <div class="box12">
+            <h3 class="box13">Ticket Pass Bag</h3>
+            <button class="box14" id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="box15" id="cartItems"></div>
+        <div class="box16">
+            <div class="box17">
+                <span>Total Amount</span>
+                <strong id="cartTotal">$0</strong>
+            </div>
+            <button class="box18 action-btn" id="checkoutBtn">Confirm Booking</button>
+        </div>
+    </aside>
+
+    <header class="box19">
+        <div class="box20">
+            <a href="#" class="box21 drop-item">
+                <i class="fa-solid fa-crown"></i>
+                <span>VELORA.EVENTS</span>
+            </a>
+            <nav class="box22">
+                <a href="#events" class="box23 drop-item">Events</a>
+                <a href="#features" class="box24 drop-item">Platform</a>
+                <a href="#venues" class="box25 drop-item">Venues</a>
+                <a href="#packages" class="box26 drop-item">Packages</a>
+                <a href="#reviews" class="box27 drop-item">Clients</a>
+            </nav>
+            <div class="box28">
+                <button class="box29 drop-item" id="themeToggle" aria-label="Theme">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="box30 drop-item" id="openWishlist" aria-label="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="box31" id="wishlistCount">0</span>
+                </button>
+                <button class="box32 drop-item" id="openCart" aria-label="Cart">
+                    <i class="fa-solid fa-ticket"></i>
+                    <span class="box33" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="box34">
+        <section class="box35">
+            <div class="box36">
+                <div class="box37 reveal">
+                    <span class="box38">NEXT-GEN EVENT ARCHITECTURE</span>
+                    <h1 class="box39">Orchestrate Extraordinary Gatherings With Precision</h1>
+                    <p class="box40">From global tech summits to private luxury galas, manage ticketing, stage production, VIP hospitality, and live analytics from one unified command center.</p>
+                    <div class="box41">
+                        <a href="#events" class="box42 action-btn">Explore Events</a>
+                        <a href="#packages" class="box43">Host an Event</a>
+                    </div>
+                    <div class="box44">
+                        <div class="box45">
+                            <strong>480+</strong>
+                            <span>Global Summits</span>
+                        </div>
+                        <div class="box46">
+                            <strong>1.2M</strong>
+                            <span>Tickets Issued</span>
+                        </div>
+                        <div class="box47">
+                            <strong>99.8%</strong>
+                            <span>Client Retention</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="box48 reveal">
+                    <div class="box49">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=80" alt="">
+                        <div class="box50">
+                            <div class="box51">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                <div>
+                                    <span>LIVE NOW</span>
+                                    <strong>Aurelia Tech & Design Expo 2026</strong>
+                                </div>
+                            </div>
+                            <span class="box52">VIP Passes Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="box53" id="events">
+            <div class="box54">
+                <div class="box55 reveal">
+                    <div>
+                        <span class="box56">CURATED EXPERIENCES</span>
+                        <h2 class="box57">Upcoming Flagship Events</h2>
+                    </div>
+                    <div class="box58">
+                        <button class="box59 active" data-filter="all">All Events</button>
+                        <button class="box60" data-filter="conference">Summits</button>
+                        <button class="box61" data-filter="gala">Luxury Galas</button>
+                        <button class="box62" data-filter="concert">Live Shows</button>
+                    </div>
+                </div>
+
+                <div class="box63" id="eventsGrid">
+                    <article class="box64 reveal" data-category="conference" data-id="1" data-title="Global AI & Architecture Summit" data-price="320" data-img="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80">
+                        <div class="box65">
+                            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80" alt="">
+                            <span class="box66">SUMMIT</span>
+                            <button class="box67 wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="box68">
+                            <div class="box69">
+                                <span><i class="fa-regular fa-calendar"></i> Dec 18, 2026</span>
+                                <span><i class="fa-solid fa-location-dot"></i> Samarkand Congress Hall</span>
+                            </div>
+                            <h3 class="box70">Global AI & Architecture Summit</h3>
+                            <p class="box71">Three days of keynote panels, executive networking lounges, and interactive spatial design labs.</p>
+                            <div class="box72">
+                                <span class="box73">$320 <small>/ Pass</small></span>
+                                <button class="box74 add-cart-btn action-btn">Reserve Pass</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="box75 reveal" data-category="gala" data-id="2" data-title="Nocturne Royal Charity Gala" data-price="550" data-img="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80">
+                        <div class="box76">
+                            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="">
+                            <span class="box77">GALA</span>
+                            <button class="box78 wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="box79">
+                            <div class="box80">
+                                <span><i class="fa-regular fa-calendar"></i> Dec 24, 2026</span>
+                                <span><i class="fa-solid fa-location-dot"></i> Registan Grand Pavilion</span>
+                            </div>
+                            <h3 class="box81">Nocturne Royal Charity Gala</h3>
+                            <p class="box82">Black-tie culinary symphony, private art auction, and chamber orchestra beneath bespoke chandelier installations.</p>
+                            <div class="box83">
+                                <span class="box84">$550 <small>/ VIP Table</small></span>
+                                <button class="box85 add-cart-btn action-btn">Reserve Pass</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="box86 reveal" data-category="concert" data-id="3" data-title="Symphony of Lights Arena" data-price="180" data-img="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80">
+                        <div class="box87">
+                            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="">
+                            <span class="box88">LIVE SHOW</span>
+                            <button class="box89 wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="box90">
+                            <div class="box91">
+                                <span><i class="fa-regular fa-calendar"></i> Jan 09, 2027</span>
+                                <span><i class="fa-solid fa-location-dot"></i> Silk Road Arena</span>
+                            </div>
+                            <h3 class="box92">Symphony of Lights Arena</h3>
+                            <p class="box93">360-degree kinetic stage engineering paired with spatial acoustic mastering and immersive projection mapping.</p>
+                            <div class="box94">
+                                <span class="box95">$180 <small>/ Pass</small></span>
+                                <button class="box96 add-cart-btn action-btn">Reserve Pass</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="box97 reveal" data-category="conference" data-id="4" data-title="Fintech & Venture Forum" data-price="410" data-img="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80">
+                        <div class="box98">
+                            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="">
+                            <span class="box99">SUMMIT</span>
+                            <button class="box100 wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="box101">
+                            <div class="box102">
+                                <span><i class="fa-regular fa-calendar"></i> Jan 21, 2027</span>
+                                <span><i class="fa-solid fa-location-dot"></i> Tashkent Skyline Center</span>
+                            </div>
+                            <h3 class="box103">Fintech & Venture Forum</h3>
+                            <p class="box104">Closed-door investor pitch suites, cross-border banking workshops, and executive roundtables.</p>
+                            <div class="box105">
+                                <span class="box106">$410 <small>/ Pass</small></span>
+                                <button class="box107 add-cart-btn action-btn">Reserve Pass</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="box108 reveal" data-category="gala" data-id="5" data-title="Haute Couture Winter Showcase" data-price="490" data-img="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80">
+                        <div class="box109">
+                            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="">
+                            <span class="box110">GALA</span>
+                            <button class="box111 wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="box112">
+                            <div class="box113">
+                                <span><i class="fa-regular fa-calendar"></i> Feb 04, 2027</span>
+                                <span><i class="fa-solid fa-location-dot"></i> Aurelia Glass Atrium</span>
+                            </div>
+                            <h3 class="box114">Haute Couture Winter Showcase</h3>
+                            <p class="box115">Front-row runway seating, backstage atelier access, and curated champagne reception.</p>
+                            <div class="box116">
+                                <span class="box117">$490 <small>/ Front Row</small></span>
+                                <button class="box118 add-cart-btn action-btn">Reserve Pass</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="box119 reveal" data-category="concert" data-id="6" data-title="Velvet Jazz & Classical Night" data-price="240" data-img="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80">
+                        <div class="box120">
+                            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="">
+                            <span class="box121">LIVE SHOW</span>
+                            <button class="box122 wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="box123">
+                            <div class="box124">
+                                <span><i class="fa-regular fa-calendar"></i> Feb 14, 2027</span>
+                                <span><i class="fa-solid fa-location-dot"></i> Grand Opera House</span>
+                            </div>
+                            <h3 class="box125">Velvet Jazz & Classical Night</h3>
+                            <p class="box126">Intimate candlelit acoustics featuring world-renowned soloists and private mezzanine lounge service.</p>
+                            <div class="box127">
+                                <span class="box128">$240 <small>/ Box Seat</small></span>
+                                <button class="box129 add-cart-btn action-btn">Reserve Pass</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="box130" id="features">
+            <div class="box131">
+                <div class="box132 reveal">
+                    <span class="box133">ENTERPRISE SUITE</span>
+                    <h2 class="box134">Built For Seamless Event Execution</h2>
+                </div>
+                <div class="box135">
+                    <div class="box136 reveal">
+                        <div class="box137"><i class="fa-solid fa-qrcode"></i></div>
+                        <h3>Instant RFID & QR Access</h3>
+                        <p>Sub-second guest check-in with encrypted digital badges, VIP zone permissions, and real-time capacity tracking.</p>
+                    </div>
+                    <div class="box138 reveal">
+                        <div class="box139"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>3D Stage & Floor Mapping</h3>
+                        <p>Interactive seating charts, exhibitor booth allocation, and lighting rig simulation prior to venue load-in.</p>
+                    </div>
+                    <div class="box140 reveal">
+                        <div class="box141"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Live Revenue Telemetry</h3>
+                        <p>Track ticket velocity, sponsor ROI, and attendee dwell times from a unified executive dashboard.</p>
+                    </div>
+                    <div class="box142 reveal">
+                        <div class="box143"><i class="fa-solid fa-champagne-glasses"></i></div>
+                        <h3>Concierge & Hospitality</h3>
+                        <p>Automated chauffeur dispatch, hotel block synchronization, and bespoke dietary management for VIP guests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="box144" id="venues">
+            <div class="box145">
+                <div class="box146 reveal">
+                    <span class="box147">SIGNATURE LOCATIONS</span>
+                    <h2 class="box148">Architectural Venues & Spaces</h2>
+                </div>
+                <div class="box149">
+                    <div class="box150 reveal">
+                        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="">
+                        <div class="box151">
+                            <span>CAPACITY: 2,500 GUESTS</span>
+                            <h3>The Obsidian Ballroom</h3>
+                            <p>24-meter vaulted ceilings, integrated Dolby Atmos array, and private helipad access.</p>
+                        </div>
+                    </div>
+                    <div class="box152 reveal">
+                        <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=900&q=80" alt="">
+                        <div class="box153">
+                            <span>CAPACITY: 4,200 GUESTS</span>
+                            <h3>Aurelia Convention Dome</h3>
+                            <p>Modular exhibition halls with 8K panoramic LED walls and dedicated press broadcast suites.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="box154" id="packages">
+            <div class="box155">
+                <div class="box156 reveal">
+                    <span class="box157">ORGANIZER TIERS</span>
+                    <h2 class="box158">Production & Management Packages</h2>
+                </div>
+                <div class="box159">
+                    <div class="box160 reveal" data-id="101" data-title="Boutique Event Suite" data-price="1200" data-img="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80">
+                        <span class="box161">ESSENTIAL</span>
+                        <h3>Boutique Event Suite</h3>
+                        <div class="box162">$1,200 <span>/ event</span></div>
+                        <ul class="box163">
+                            <li><i class="fa-solid fa-check"></i> Up to 500 Digital Tickets</li>
+                            <li><i class="fa-solid fa-check"></i> Custom Branded Event Portal</li>
+                            <li><i class="fa-solid fa-check"></i> QR Check-In Mobile App</li>
+                            <li><i class="fa-solid fa-check"></i> Standard Analytics Export</li>
+                        </ul>
+                        <button class="box164 add-cart-btn action-btn">Select Package</button>
+                    </div>
+
+                    <div class="box165 reveal" data-id="102" data-title="Executive Summit Pro" data-price="2800" data-img="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80">
+                        <span class="box166">MOST POPULAR</span>
+                        <h3>Executive Summit Pro</h3>
+                        <div class="box167">$2,800 <span>/ event</span></div>
+                        <ul class="box168">
+                            <li><i class="fa-solid fa-check"></i> Up to 3,000 VIP & General Passes</li>
+                            <li><i class="fa-solid fa-check"></i> 3D Floorplan & Booth Builder</li>
+                            <li><i class="fa-solid fa-check"></i> On-Site Technical Producer</li>
+                            <li><i class="fa-solid fa-check"></i> Sponsor Lead Capture System</li>
+                        </ul>
+                        <button class="box169 add-cart-btn action-btn">Select Package</button>
+                    </div>
+
+                    <div class="box170 reveal" data-id="103" data-title="Royal Bespoke Production" data-price="5400" data-img="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80">
+                        <span class="box171">ENTERPRISE</span>
+                        <h3>Royal Bespoke Production</h3>
+                        <div class="box172">$5,400 <span>/ event</span></div>
+                        <ul class="box173">
+                            <li><i class="fa-solid fa-check"></i> Unlimited Global Ticketing</li>
+                            <li><i class="fa-solid fa-check"></i> Full Stage & Lighting Direction</li>
+                            <li><i class="fa-solid fa-check"></i> Dedicated VIP Concierge Team</li>
+                            <li><i class="fa-solid fa-check"></i> 24/7 Command Center Support</li>
+                        </ul>
+                        <button class="box174 add-cart-btn action-btn">Select Package</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="box175" id="reviews">
+            <div class="box176">
+                <div class="box177 reveal">
+                    <span class="box178">CLIENT ENDORSEMENTS</span>
+                    <h2 class="box179">Trusted By Global Directors</h2>
+                </div>
+                <div class="box180">
+                    <div class="box181 reveal">
+                        <div class="box182">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>"VELORA.EVENTS handled 2,400 international delegates for our annual summit without a single queue at registration. Pure architectural precision."</p>
+                        <div class="box183">
+                            <strong>Kamila Rakhimova</strong>
+                            <span>Director, Silk Road Venture Forum</span>
+                        </div>
+                    </div>
+                    <div class="box184 reveal">
+                        <div class="box185">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>"Their stage lighting choreography and VIP table concierge transformed our charity gala into the most talked-about evening of the year."</p>
+                        <div class="box186">
+                            <strong>Alexander Vance</strong>
+                            <span>Founder, Aurelia Luxury Group</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="box187">
+            <div class="box188 reveal">
+                <div class="box189">
+                    <span class="box190">BESPOKE CONSULTATION</span>
+                    <h2>Ready To Architect Your Next Flagship Event?</h2>
+                    <p>Submit your event brief and our executive producers will prepare a tailored venue, staging, and ticketing blueprint within 24 hours.</p>
+                </div>
+                <form class="box191" id="briefForm">
+                    <input type="text" placeholder="Your Full Name" required>
+                    <input type="email" placeholder="Corporate Email" required>
+                    <select required>
+                        <option value="">Select Event Scale</option>
+                        <option value="100-500">100 - 500 Guests</option>
+                        <option value="500-2000">500 - 2,000 Guests</option>
+                        <option value="2000+">2,000+ Guests</option>
+                    </select>
+                    <button type="submit" class="box192 action-btn" id="briefSubmitBtn">Request Blueprint</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="box193">
+        <div class="box194">
+            <div class="box195">
+                <a href="#" class="box196">
+                    <i class="fa-solid fa-crown"></i>
+                    <span>VELORA.EVENTS</span>
+                </a>
+                <p>Architectural event management, luxury production, and intelligent ticketing infrastructure.</p>
+            </div>
+            <div class="box197">
+                <h4>Platform</h4>
+                <a href="#events">Upcoming Events</a>
+                <a href="#features">Enterprise Suite</a>
+                <a href="#venues">Signature Venues</a>
+                <a href="#packages">Organizer Tiers</a>
+            </div>
+            <div class="box198">
+                <h4>Headquarters</h4>
+                <span>Registan Boulevard 14, Samarkand</span>
+                <span>concierge@velora.events</span>
+                <span>+998 90 123 45 67</span>
+            </div>
+        </div>
+        <div class="box199">
+            <span>2026 VELORA.EVENTS. All Rights Reserved.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
